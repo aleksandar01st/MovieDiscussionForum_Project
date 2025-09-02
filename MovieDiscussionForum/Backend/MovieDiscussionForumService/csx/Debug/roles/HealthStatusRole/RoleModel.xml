@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RoleModel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="HealthStatusRole" version="2.9.8999.45" xmlns="http://schemas.microsoft.com/ServiceHosting/2008/10/ServiceDefinition">
+  <Runtime>
+    <EntryPoint>
+      <NetFxEntryPoint assemblyName="HealthStatusRole.dll" targetFrameworkVersion="v4.0" />
+    </EntryPoint>
+  </Runtime>
+  <Properties>
+    <Property name="TargetFrameworkVersion" value="v4.5.1" />
+    <Property name="OutputDir" value="C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\" />
+    <Property name="RoleTargetFramework" value="v4.5.1" />
+    <Property name="SitePhysicalPath" value="C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthStatusRole\" />
+    <Property name="EntryPoint" value="HealthStatusRole.dll" />
+    <Property name="SetPlatform" value="Platform=AnyCPU" />
+    <Property name="SourceDir" value="C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthStatusRole\" />
+    <Property name="RoleType" value="Web" />
+    <Property name="Platform" value="AnyCPU" />
+    <Property name="RoleName" value="HealthStatusRole" />
+    <Property name="Configuration" value="Debug" />
+    <Property name="SetConfiguration" value="Configuration=Debug" />
+    <Property name="ProjectName" value="HealthStatusRole" />
+    <Property name="TargetRuntimeVersion" value="v4.0" />
+  </Properties>
+  <Sites>
+    <Site name="Web" physicalDirectory="C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthStatusRole\">
+      <Bindings>
+        <Binding name="Endpoint1" endpointName="Endpoint1" />
+      </Bindings>
+    </Site>
+  </Sites>
+</RoleModel>

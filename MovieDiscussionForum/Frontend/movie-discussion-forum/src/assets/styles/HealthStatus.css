@@ -1,0 +1,60 @@
+/* Health Status Page */
+.health-status-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  background-color: #1e1e1e;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.health-status-container h2 {
+  margin-bottom: 1rem;
+  color: orange;
+}
+
+.health-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.health-table th,
+.health-table td {
+  border: 1px solid #333;
+  padding: 0.8rem;
+  text-align: center;
+}
+
+.health-table th {
+  background-color: #121212;
+  color: orange;
+}
+
+.health-ok {
+  color: lightgreen;
+  font-weight: bold;
+}
+
+.health-not-ok {
+  color: red;
+  font-weight: bold;
+}
+
+.availability {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.availability div {
+  background-color: #121212;
+  padding: 1rem;
+  border-radius: 6px;
+  flex: 1;
+  text-align: center;
+}
+
+.availability span {
+  font-size: 1.5rem;
+  font-weight: bold;
+}

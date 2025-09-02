@@ -1,0 +1,74 @@
+.update-account-container {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.4);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.update-account-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: orange;
+  font-size: 1.8rem;
+}
+
+.update-account-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.update-account-form input,
+.update-account-form select {
+  padding: 0.8rem;
+  border: 1px solid #333;
+  border-radius: 4px;
+  background-color: #2a2a2a;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.update-account-form input:focus,
+.update-account-form select:focus {
+  border-color: orange;
+}
+
+.update-account-form input[type="file"] {
+  padding: 0.4rem;
+  background-color: transparent;
+}
+
+.update-account-form button {
+  background-color: orange;
+  color: black;
+  font-weight: bold;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.update-account-form button:hover {
+  background-color: #ffae42;
+}
+
+.update-account-preview {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.update-account-preview img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid orange;
+  object-fit: cover;
+}

@@ -1,0 +1,58 @@
+/* New Discussion Page */
+.new-discussion-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  background-color: #1e1e1e;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.new-discussion-container h2 {
+  margin-bottom: 1.5rem;
+  color: orange;
+}
+
+.new-discussion-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.new-discussion-form input,
+.new-discussion-form select,
+.new-discussion-form textarea {
+  background-color: #121212;
+  color: white;
+  border: 1px solid #333;
+  padding: 0.7rem;
+  border-radius: 4px;
+}
+
+.new-discussion-form input[type="file"] {
+  padding: 0.3rem;
+}
+
+.new-discussion-form button {
+  background-color: orange;
+  color: black;
+  border: none;
+  padding: 0.7rem;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.new-discussion-form button:hover {
+  background-color: darkorange;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}

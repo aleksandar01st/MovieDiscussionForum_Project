@@ -1,0 +1,1016 @@
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\bin\Debug\ServiceConfiguration.cscfg
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\bin\Debug\ServiceDefinition.csdef
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Antlr3.Runtime.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Antlr3.Runtime.pdb
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\HealthStatusRole.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\HealthStatusRole.dll.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\HealthStatusRole.etwManifests.lst
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\HealthStatusRole.pdb
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\MonAgentListener.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Newtonsoft.Json.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Newtonsoft.Json.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csc.exe
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csc.exe.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csc.rsp
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csi.exe
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csi.exe.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csi.rsp
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.AppContext.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Console.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.IO.Compression.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Net.Http.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.ValueTuple.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\vbc.exe
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\vbc.exe.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\vbc.rsp
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\VBCSCompiler.exe
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Net.Http.Formatting.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Net.Http.Formatting.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Helpers.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Helpers.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.WebHost.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.WebHost.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Mvc.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Mvc.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Optimization.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Optimization.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Razor.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Razor.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.Razor.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.Razor.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\WebGrease.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Antlr3.Runtime.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Antlr3.Runtime.pdb
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\BouncyCastle.Crypto.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\BouncyCastle.Crypto.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.KeyVault.Core.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.KeyVault.Core.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Bcl.TimeProvider.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Bcl.TimeProvider.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Abstractions.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Abstractions.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Abstractions.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Logging.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Logging.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Tokens.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Configuration.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Configuration.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Storage.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Storage.pdb
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Storage.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MonAgentListener.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MovieDiscussionServiceRole.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MovieDiscussionServiceRole.dll.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MovieDiscussionServiceRole.etwManifests.lst
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MovieDiscussionServiceRole.pdb
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.Bson.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.Bson.pdb
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.Bson.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csc.exe
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csc.exe.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csc.rsp
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csi.exe
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csi.exe.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csi.rsp
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.AppContext.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Console.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.IO.Compression.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Net.Http.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.ValueTuple.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\vbc.exe
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\vbc.exe.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\vbc.rsp
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\VBCSCompiler.exe
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Buffers.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Buffers.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Memory.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Memory.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Net.Http.Formatting.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Net.Http.Formatting.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Numerics.Vectors.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Numerics.Vectors.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Text.Encodings.Web.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Text.Encodings.Web.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Text.Json.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Text.Json.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.ValueTuple.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.ValueTuple.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Cors.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Helpers.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Helpers.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.Cors.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.Cors.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.WebHost.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.WebHost.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Mvc.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Mvc.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Optimization.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Optimization.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Razor.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Razor.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.Razor.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.Razor.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\WebGrease.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\HealthMonitoringServiceRole.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\HealthMonitoringServiceRole.dll.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\HealthMonitoringServiceRole.pdb
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\MonAgentListener.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\MonAgentListener.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\NotificationServiceRole.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\NotificationServiceRole.dll.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\NotificationServiceRole.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\bin\Debug\ServiceConfiguration.cscfg
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\bin\Debug\ServiceDefinition.csdef
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Antlr3.Runtime.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Antlr3.Runtime.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\HealthStatusRole.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\HealthStatusRole.dll.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\HealthStatusRole.etwManifests.lst
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\HealthStatusRole.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.Web.Infrastructure.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\MonAgentListener.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Newtonsoft.Json.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Newtonsoft.Json.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csc.exe
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csc.exe.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csc.rsp
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csi.exe
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csi.exe.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csi.rsp
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.AppContext.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Collections.Immutable.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Console.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Globalization.Calendars.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.IO.Compression.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.IO.FileSystem.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Net.Http.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Net.Sockets.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Reflection.Metadata.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.ValueTuple.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Xml.XPath.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\vbc.exe
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\vbc.exe.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\vbc.rsp
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\VBCSCompiler.exe
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\VBCSCompiler.exe.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Net.Http.Formatting.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Net.Http.Formatting.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Helpers.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Helpers.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.WebHost.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.WebHost.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Mvc.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Mvc.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Optimization.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Optimization.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Razor.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Razor.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.Deployment.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.Deployment.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.Razor.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.Razor.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\WebGrease.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Antlr3.Runtime.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Antlr3.Runtime.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Core.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Core.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Identity.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Identity.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Storage.Blobs.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Storage.Blobs.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Storage.Common.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Storage.Common.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Storage.Queues.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Storage.Queues.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\BouncyCastle.Crypto.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\BouncyCastle.Crypto.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.KeyVault.Core.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.KeyVault.Core.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.Extensions.Storage.Blobs.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.Extensions.Storage.Blobs.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.Extensions.Storage.Queues.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.Extensions.Storage.Queues.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.Host.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Bcl.TimeProvider.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Bcl.TimeProvider.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Azure.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Azure.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.Binder.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.Binder.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.EnvironmentVariables.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.FileExtensions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.Json.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.Json.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.DependencyInjection.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.DependencyInjection.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.FileProviders.Physical.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.FileSystemGlobbing.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Hosting.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Hosting.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.Configuration.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.Configuration.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Options.ConfigurationExtensions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Options.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Options.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Primitives.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Primitives.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Abstractions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Abstractions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Client.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Client.Extensions.Msal.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Client.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Abstractions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Abstractions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Logging.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Logging.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Tokens.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Tokens.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Security.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Security.Jwt.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Security.Jwt.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Security.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Web.Infrastructure.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Configuration.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Configuration.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Storage.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Storage.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Storage.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MonAgentListener.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MovieDiscussionServiceRole.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MovieDiscussionServiceRole.dll.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MovieDiscussionServiceRole.etwManifests.lst
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MovieDiscussionServiceRole.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.Bson.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.Bson.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.Bson.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Owin.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csc.exe
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csc.exe.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csc.rsp
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csi.exe
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csi.exe.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csi.rsp
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.AppContext.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Collections.Immutable.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Console.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Globalization.Calendars.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.IO.Compression.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.IO.FileSystem.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Net.Http.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Net.Sockets.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Reflection.Metadata.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.ValueTuple.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Xml.XPath.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\vbc.exe
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\vbc.exe.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\vbc.rsp
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\VBCSCompiler.exe
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\VBCSCompiler.exe.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Buffers.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Buffers.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.ClientModel.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.ClientModel.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.ComponentModel.Annotations.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Diagnostics.TraceSource.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IdentityModel.Tokens.Jwt.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IdentityModel.Tokens.Jwt.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IO.FileSystem.AccessControl.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IO.FileSystem.AccessControl.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IO.Hashing.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IO.Hashing.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Memory.Data.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Memory.Data.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Memory.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Memory.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Net.Http.Formatting.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Net.Http.Formatting.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Numerics.Vectors.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Numerics.Vectors.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Security.AccessControl.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Security.AccessControl.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Security.Cryptography.ProtectedData.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Security.Principal.Windows.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Security.Principal.Windows.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Text.Encodings.Web.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Text.Encodings.Web.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Text.Json.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Text.Json.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Threading.Tasks.Dataflow.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Threading.Tasks.Dataflow.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Threading.Tasks.Extensions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Threading.Tasks.Extensions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.ValueTuple.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.ValueTuple.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Cors.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Helpers.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Helpers.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.Cors.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.Cors.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.Owin.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.Owin.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.WebHost.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.WebHost.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Mvc.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Mvc.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Optimization.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Optimization.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Razor.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Razor.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.Deployment.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.Deployment.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.Razor.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.Razor.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\WebGrease.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\HealthMonitoringServiceRole.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\HealthMonitoringServiceRole.dll.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\HealthMonitoringServiceRole.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\MonAgentListener.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\DotNetEnv.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Azure.KeyVault.Core.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Azure.KeyVault.Core.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Extensions.Configuration.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Extensions.Configuration.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Extensions.Primitives.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Extensions.Primitives.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.WindowsAzure.Storage.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.WindowsAzure.Storage.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.WindowsAzure.Storage.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\MonAgentListener.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Newtonsoft.Json.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Newtonsoft.Json.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\NotificationServiceRole.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\NotificationServiceRole.dll.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\NotificationServiceRole.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\ServiceStack.Text.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\ServiceStack.Text.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Sprache.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Sprache.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Buffers.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Buffers.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Diagnostics.DiagnosticSource.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Diagnostics.DiagnosticSource.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Memory.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Memory.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Numerics.Vectors.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Numerics.Vectors.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Runtime.CompilerServices.Unsafe.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Runtime.CompilerServices.Unsafe.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\DotNetEnv.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Azure.KeyVault.Core.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Azure.KeyVault.Core.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Extensions.Configuration.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Extensions.Configuration.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Extensions.Primitives.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Extensions.Primitives.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Configuration.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Configuration.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Storage.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Storage.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Storage.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Newtonsoft.Json.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Newtonsoft.Json.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\NotificationServiceRole.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\NotificationServiceRole.dll.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\NotificationServiceRole.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Sprache.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Sprache.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\BCrypt.Net-Next.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\BCrypt.Net-Next.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\bin\Debug\ServiceConfiguration.cscfg
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\bin\Debug\ServiceDefinition.csdef
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Antlr3.Runtime.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Antlr3.Runtime.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\HealthStatusRole.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\HealthStatusRole.dll.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\HealthStatusRole.etwManifests.lst
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\HealthStatusRole.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\MonAgentListener.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Newtonsoft.Json.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Newtonsoft.Json.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csc.exe
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csc.exe.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csc.rsp
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csi.exe
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csi.exe.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\csi.rsp
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.AppContext.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Console.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.IO.Compression.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Net.Http.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.ValueTuple.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\vbc.exe
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\vbc.exe.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\vbc.rsp
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\VBCSCompiler.exe
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Net.Http.Formatting.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Net.Http.Formatting.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Helpers.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Helpers.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.WebHost.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.WebHost.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Mvc.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Mvc.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Optimization.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Optimization.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Razor.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Razor.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.Razor.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.Razor.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.WebPages.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\WebGrease.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Antlr3.Runtime.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Antlr3.Runtime.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Core.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Core.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Identity.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Identity.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Storage.Blobs.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Storage.Blobs.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Storage.Common.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Storage.Common.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Storage.Queues.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Azure.Storage.Queues.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\BCrypt.Net-Next.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\BCrypt.Net-Next.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\BouncyCastle.Crypto.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\BouncyCastle.Crypto.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.KeyVault.Core.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.KeyVault.Core.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.Extensions.Storage.Blobs.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.Extensions.Storage.Blobs.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.Extensions.Storage.Queues.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.Extensions.Storage.Queues.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.Host.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Azure.WebJobs.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Bcl.TimeProvider.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Bcl.TimeProvider.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Azure.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Azure.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.Binder.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.EnvironmentVariables.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.FileExtensions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.Json.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Configuration.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.FileProviders.Physical.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.FileSystemGlobbing.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Hosting.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Hosting.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.Configuration.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Logging.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Options.ConfigurationExtensions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Options.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Options.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Primitives.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Extensions.Primitives.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Abstractions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Abstractions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Client.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Client.Extensions.Msal.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Identity.Client.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Abstractions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Logging.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Logging.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.IdentityModel.Tokens.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Security.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Security.Jwt.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Security.Jwt.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.Security.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Owin.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Configuration.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Configuration.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Storage.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Storage.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Microsoft.WindowsAzure.Storage.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MonAgentListener.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MovieDiscussionServiceRole.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MovieDiscussionServiceRole.dll.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MovieDiscussionServiceRole.etwManifests.lst
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\MovieDiscussionServiceRole.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.Bson.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.Bson.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.Bson.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Newtonsoft.Json.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\Owin.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csc.exe
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csc.exe.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csc.rsp
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csi.exe
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csi.exe.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\csi.rsp
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.AppContext.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Console.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.IO.Compression.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Net.Http.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.ValueTuple.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\vbc.exe
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\vbc.exe.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\vbc.rsp
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\VBCSCompiler.exe
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Buffers.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Buffers.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.ClientModel.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.ClientModel.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.ComponentModel.Annotations.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Diagnostics.TraceSource.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IO.FileSystem.AccessControl.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IO.FileSystem.AccessControl.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IO.Hashing.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.IO.Hashing.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Memory.Data.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Memory.Data.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Memory.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Memory.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Net.Http.Formatting.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Net.Http.Formatting.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Numerics.Vectors.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Numerics.Vectors.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Security.AccessControl.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Security.AccessControl.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Security.Principal.Windows.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Security.Principal.Windows.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Text.Encodings.Web.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Text.Encodings.Web.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Text.Json.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Text.Json.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Threading.Tasks.Dataflow.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Threading.Tasks.Dataflow.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.ValueTuple.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.ValueTuple.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Cors.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Helpers.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Helpers.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.Cors.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.Cors.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.Owin.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.Owin.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.WebHost.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.WebHost.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Http.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Mvc.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Mvc.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Optimization.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Optimization.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Razor.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.Razor.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.Razor.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.Razor.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\System.Web.WebPages.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\MovieDiscussionServiceRole\bin\WebGrease.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\DotNetEnv.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\HealthMonitoringServiceRole.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\HealthMonitoringServiceRole.dll.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\HealthMonitoringServiceRole.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Azure.KeyVault.Core.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Azure.KeyVault.Core.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Extensions.Configuration.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Extensions.Configuration.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Extensions.Primitives.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.Extensions.Primitives.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Configuration.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Configuration.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Storage.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Storage.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Microsoft.WindowsAzure.Storage.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\MonAgentListener.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Newtonsoft.Json.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Newtonsoft.Json.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\NotificationServiceRole.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\NotificationServiceRole.dll.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\NotificationServiceRole.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Sprache.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\Sprache.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\DotNetEnv.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Azure.KeyVault.Core.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Azure.KeyVault.Core.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Extensions.Configuration.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Extensions.Configuration.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Extensions.Primitives.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.Extensions.Primitives.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.WindowsAzure.Storage.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.WindowsAzure.Storage.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Microsoft.WindowsAzure.Storage.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\MonAgentListener.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Newtonsoft.Json.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Newtonsoft.Json.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\NotificationServiceRole.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\NotificationServiceRole.dll.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\NotificationServiceRole.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\ServiceStack.Text.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\ServiceStack.Text.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Sprache.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\Sprache.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Buffers.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Buffers.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Memory.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Memory.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Numerics.Vectors.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Numerics.Vectors.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\NotificationServiceRole\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.Azure.KeyVault.Core.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.Azure.KeyVault.Core.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.WindowsAzure.Configuration.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.WindowsAzure.Configuration.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.WindowsAzure.Storage.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.WindowsAzure.Storage.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Microsoft.WindowsAzure.Storage.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Newtonsoft.Json.Bson.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Newtonsoft.Json.Bson.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\Newtonsoft.Json.Bson.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Buffers.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Buffers.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Memory.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Memory.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Numerics.Vectors.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Numerics.Vectors.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Cors.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.Cors.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthStatusRole\bin\System.Web.Http.Cors.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\MovieDiscussionForumService\obj\Debug\HealthMonitoringServiceRole\System.Runtime.CompilerServices.Unsafe.xml

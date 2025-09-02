@@ -1,0 +1,34 @@
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\AdminToolsConsoleApp.exe.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\AdminToolsConsoleApp.exe
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\AdminToolsConsoleApp.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.Azure.KeyVault.Core.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.WindowsAzure.Configuration.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.WindowsAzure.Storage.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Newtonsoft.Json.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.Azure.KeyVault.Core.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.WindowsAzure.Configuration.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.WindowsAzure.Storage.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.WindowsAzure.Storage.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Newtonsoft.Json.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\obj\Debug\AdminToolsConsoleApp.csproj.AssemblyReference.cache
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\obj\Debug\AdminToolsConsoleApp.csproj.CoreCompileInputs.cache
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\obj\Debug\AdminToo.5491D41C.Up2Date
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\obj\Debug\AdminToolsConsoleApp.exe
+C:\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\obj\Debug\AdminToolsConsoleApp.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\AdminToolsConsoleApp.exe.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\AdminToolsConsoleApp.exe
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\AdminToolsConsoleApp.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.Azure.KeyVault.Core.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.WindowsAzure.Configuration.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.WindowsAzure.Storage.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.Azure.KeyVault.Core.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.WindowsAzure.Configuration.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.WindowsAzure.Storage.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Microsoft.WindowsAzure.Storage.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\obj\Debug\AdminToolsConsoleApp.csproj.AssemblyReference.cache
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\obj\Debug\AdminToolsConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\obj\Debug\AdminToo.5491D41C.Up2Date
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\obj\Debug\AdminToolsConsoleApp.exe
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\AdminToolsConsoleApp\obj\Debug\AdminToolsConsoleApp.pdb

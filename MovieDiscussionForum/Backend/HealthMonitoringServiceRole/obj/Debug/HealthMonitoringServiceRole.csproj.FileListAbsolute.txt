@@ -1,0 +1,83 @@
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\HealthMonitoringServiceRole.dll.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\HealthMonitoringServiceRole.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\HealthMonitoringServiceRole.pdb
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\HealthMonitoringServiceRole.etwManifests.lst
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\MonAgentListener.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMonitoringServiceRole.csproj.AssemblyReference.cache
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMonitoringServiceRole.csproj.CoreCompileInputs.cache
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMo.1039FFDC.Up2Date
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMonitoringServiceRole.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMonitoringServiceRole.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\HealthMonitoringServiceRole.dll.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\HealthMonitoringServiceRole.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\HealthMonitoringServiceRole.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\HealthMonitoringServiceRole.etwManifests.lst
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\MonAgentListener.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMonitoringServiceRole.csproj.AssemblyReference.cache
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMonitoringServiceRole.csproj.CoreCompileInputs.cache
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMo.1039FFDC.Up2Date
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMonitoringServiceRole.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMonitoringServiceRole.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Azure.KeyVault.Core.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Configuration.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Storage.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Newtonsoft.Json.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\NotificationServiceRole.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\DotNetEnv.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Sprache.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\NotificationServiceRole.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\NotificationServiceRole.dll.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Azure.KeyVault.Core.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Configuration.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Storage.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Storage.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Newtonsoft.Json.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Sprache.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Extensions.Configuration.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\HealthMonitoringServiceRole.dll.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\HealthMonitoringServiceRole.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\HealthMonitoringServiceRole.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\HealthMonitoringServiceRole.etwManifests.lst
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Azure.KeyVault.Core.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Configuration.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Storage.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\NotificationServiceRole.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\DotNetEnv.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\MonAgentListener.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Sprache.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\NotificationServiceRole.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\NotificationServiceRole.dll.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Azure.KeyVault.Core.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Configuration.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Storage.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.WindowsAzure.Storage.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Sprache.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Extensions.Configuration.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMonitoringServiceRole.csproj.AssemblyReference.cache
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMonitoringServiceRole.csproj.CoreCompileInputs.cache
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMo.1039FFDC.Up2Date
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMonitoringServiceRole.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\obj\Debug\HealthMonitoringServiceRole.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\HealthMonitoringServiceRole\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml

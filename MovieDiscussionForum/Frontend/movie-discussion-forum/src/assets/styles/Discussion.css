@@ -1,0 +1,117 @@
+/* Discussion Page */
+.discussion-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.error-messages {
+  color: red;
+}
+
+.discussion-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.discussion-left img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.discussion-right {
+  flex: 2;
+  background-color: #1e1e1e;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.discussion-right h2 {
+  margin-bottom: 0.5rem;
+  color: orange;
+}
+
+.discussion-meta {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+.reactions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.reactions button {
+  background-color: orange;
+  color: black;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.comments-section {
+  margin-top: 2rem;
+}
+
+.comment {
+  background-color: #2a2a2a;
+  padding: 0.8rem;
+  border-radius: 6px;
+  margin-bottom: 0.8rem;
+}
+
+.comment strong {
+  color: orange;
+}
+
+.add-comment {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.add-comment textarea {
+  background-color: #1e1e1e;
+  color: white;
+  border: 1px solid #333;
+  padding: 0.5rem;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+.add-comment button {
+  background-color: orange;
+  color: black;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button.active {
+  font-weight: bold;
+  color: green;
+}
+button.following {
+  font-weight: bold;
+  color: blue;
+}
+
+.reactions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6; /* čini ih svetlijim */
+  background-color: #e0e0e0; /* svetlija pozadina */
+  color: #666; /* tamno siva boja teksta */
+  border: 1px solid #ccc; /* neutralna ivica */
+  box-shadow: none; /* uklanja senku */
+}
+
+.reactions button:disabled:hover {
+  transform: none; /* uklanja animacije */
+  background-color: #e0e0e0; /* ostaje ista boja */
+}

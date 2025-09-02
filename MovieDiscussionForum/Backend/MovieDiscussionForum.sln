@@ -1,0 +1,65 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{CC5FD16D-436D-48AD-A40C-5A424C6E3E79}") = "MovieDiscussionForumService", "MovieDiscussionForumService\MovieDiscussionForumService.ccproj", "{D17206EA-C83A-45D1-AD63-0A466BAF3146}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieDiscussionServiceRole", "MovieDiscussionServiceRole\MovieDiscussionServiceRole.csproj", "{EA226324-9028-411F-8A78-071B00D710F0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HealthStatusRole", "HealthStatusRole\HealthStatusRole.csproj", "{29CAB8DF-933D-4C96-A7DC-2B48E38DEC0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotificationServiceRole", "NotificationServiceRole\NotificationServiceRole.csproj", "{A992767E-DACD-4AEC-BB6E-AC00F9E4B1B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HealthMonitoringServiceRole", "HealthMonitoringServiceRole\HealthMonitoringServiceRole.csproj", "{A3F95A9E-D120-41A5-8427-4FED638A63E3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Backend", "Backend", "{39348D7C-581F-4A2C-B1D6-99778A588433}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdminToolsConsoleApp", "AdminToolsConsoleApp\AdminToolsConsoleApp.csproj", "{9CA7BBCA-E83A-4365-AC51-47F0AD6DF6FD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D17206EA-C83A-45D1-AD63-0A466BAF3146}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D17206EA-C83A-45D1-AD63-0A466BAF3146}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D17206EA-C83A-45D1-AD63-0A466BAF3146}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D17206EA-C83A-45D1-AD63-0A466BAF3146}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA226324-9028-411F-8A78-071B00D710F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA226324-9028-411F-8A78-071B00D710F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA226324-9028-411F-8A78-071B00D710F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA226324-9028-411F-8A78-071B00D710F0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29CAB8DF-933D-4C96-A7DC-2B48E38DEC0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29CAB8DF-933D-4C96-A7DC-2B48E38DEC0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29CAB8DF-933D-4C96-A7DC-2B48E38DEC0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29CAB8DF-933D-4C96-A7DC-2B48E38DEC0B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A992767E-DACD-4AEC-BB6E-AC00F9E4B1B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A992767E-DACD-4AEC-BB6E-AC00F9E4B1B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A992767E-DACD-4AEC-BB6E-AC00F9E4B1B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A992767E-DACD-4AEC-BB6E-AC00F9E4B1B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3F95A9E-D120-41A5-8427-4FED638A63E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3F95A9E-D120-41A5-8427-4FED638A63E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3F95A9E-D120-41A5-8427-4FED638A63E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3F95A9E-D120-41A5-8427-4FED638A63E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9CA7BBCA-E83A-4365-AC51-47F0AD6DF6FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CA7BBCA-E83A-4365-AC51-47F0AD6DF6FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CA7BBCA-E83A-4365-AC51-47F0AD6DF6FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CA7BBCA-E83A-4365-AC51-47F0AD6DF6FD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D17206EA-C83A-45D1-AD63-0A466BAF3146} = {39348D7C-581F-4A2C-B1D6-99778A588433}
+		{EA226324-9028-411F-8A78-071B00D710F0} = {39348D7C-581F-4A2C-B1D6-99778A588433}
+		{29CAB8DF-933D-4C96-A7DC-2B48E38DEC0B} = {39348D7C-581F-4A2C-B1D6-99778A588433}
+		{A992767E-DACD-4AEC-BB6E-AC00F9E4B1B4} = {39348D7C-581F-4A2C-B1D6-99778A588433}
+		{A3F95A9E-D120-41A5-8427-4FED638A63E3} = {39348D7C-581F-4A2C-B1D6-99778A588433}
+		{9CA7BBCA-E83A-4365-AC51-47F0AD6DF6FD} = {39348D7C-581F-4A2C-B1D6-99778A588433}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {61BB430C-77F6-49F8-8801-5F37ADF1BE45}
+	EndGlobalSection
+EndGlobal

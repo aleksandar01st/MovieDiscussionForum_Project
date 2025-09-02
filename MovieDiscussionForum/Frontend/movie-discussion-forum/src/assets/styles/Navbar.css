@@ -1,0 +1,185 @@
+.navbar {
+  background-color: #1e1e1e;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid #333;
+}
+
+.auth-navbar {
+  justify-content: center;
+}
+
+.navbar h1 {
+  color: orange;
+  font-size: 1.4rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  min-width: 927px;
+  margin-left: auto;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* Linkovi */
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.navbar a:hover {
+  background-color: #333;
+}
+
+.navbar .active {
+  background-color: orange;
+  color: black;
+  font-weight: bold;
+}
+
+/* ✅ User menu i ikonica */
+.user-menu {
+  position: relative;
+  margin-left: 1.5rem;
+}
+
+.user-icon {
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+  border-radius: 50%;
+  border: 2px solid orange;
+  object-fit: cover;
+  background-color: #2a2a2a;
+  padding: 4px;
+  transition: transform 0.2s ease;
+}
+
+.user-initials {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid orange;
+  background-color: #2a2a2a;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.user-icon:hover {
+  transform: scale(1.05);
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+}
+
+.user-name {
+  color: white;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+/* Dropdown */
+.dropdown {
+  position: absolute;
+  top: 48px; /* ispod ikone */
+  right: 0;
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 6px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+  min-width: 180px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Dugmad u dropdownu */
+.dropdown button {
+  background: none;
+  border: none;
+  color: white;
+  text-align: left;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.3s;
+  width: 100%;
+}
+
+.dropdown button:hover {
+  background-color: #333;
+}
+
+/* ✅ Responsivnost: dropdown da ne beži na manjim ekranima */
+@media (max-width: 768px) {
+  .navbar ul {
+    gap: 0.8rem;
+  }
+  .dropdown {
+    right: -20px; /* malo pomeraj */
+  }
+}
+
+.search-sort-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-input {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  width: 180px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #0077ff;
+}
+
+.genre-select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.sort-button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #0077ff;
+  background-color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.sort-button:hover {
+  background-color: #0077ff;
+  color: white;
+}

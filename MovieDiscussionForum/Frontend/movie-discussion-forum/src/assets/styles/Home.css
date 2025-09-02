@@ -1,0 +1,91 @@
+/* Home - Grid kartice */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.movie-card {
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  max-width: 550px; /* dodajemo maksimalnu širinu */
+  margin: 0 auto;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.movie-card-content {
+  padding: 1rem;
+}
+
+.movie-card-content h3 {
+  margin-bottom: 0.5rem;
+  color: orange;
+}
+
+.movie-card-content p {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.movie-card-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 1rem 1rem;
+}
+
+.btn {
+  background-color: orange;
+  color: black;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  background-color: darkorange;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem 0;
+  font-family: sans-serif;
+}
+
+.pagination button {
+  background-color: transparent;
+  color: orange;
+  border: 1px solid orange;
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.pagination button:hover {
+  background-color: orange;
+  color: #1e1e1e;
+}
+
+.pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  color: #ccc;
+  font-size: 0.9rem;
+}

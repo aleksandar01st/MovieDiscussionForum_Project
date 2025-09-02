@@ -1,0 +1,95 @@
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\NotificationServiceRole.dll.config
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\NotificationServiceRole.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\NotificationServiceRole.pdb
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\NotificationServiceRole.etwManifests.lst
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\MonAgentListener.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\NotificationServiceRole.csproj.AssemblyReference.cache
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\NotificationServiceRole.csproj.CoreCompileInputs.cache
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\Notifica.45053D95.Up2Date
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\NotificationServiceRole.dll
+C:\Users\Natalija\Downloads\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\NotificationServiceRole.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\NotificationServiceRole.dll.config
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\NotificationServiceRole.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\NotificationServiceRole.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\NotificationServiceRole.etwManifests.lst
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\DotNetEnv.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Azure.KeyVault.Core.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.WindowsAzure.Storage.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Newtonsoft.Json.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\ServiceStack.Text.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Sprache.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Buffers.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Memory.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Numerics.Vectors.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\MonAgentListener.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Azure.KeyVault.Core.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Extensions.Configuration.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.WindowsAzure.Storage.pdb
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.WindowsAzure.Storage.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Newtonsoft.Json.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\ServiceStack.Text.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Sprache.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Buffers.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Memory.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Numerics.Vectors.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\NotificationServiceRole.csproj.AssemblyReference.cache
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\NotificationServiceRole.csproj.CoreCompileInputs.cache
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\Notifica.45053D95.Up2Date
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\NotificationServiceRole.dll
+C:\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\NotificationServiceRole.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\NotificationServiceRole.dll.config
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\NotificationServiceRole.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\NotificationServiceRole.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\NotificationServiceRole.etwManifests.lst
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\DotNetEnv.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Azure.KeyVault.Core.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.WindowsAzure.Diagnostics.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.WindowsAzure.Storage.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\ServiceStack.Text.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Sprache.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Buffers.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Memory.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\MonAgentListener.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Azure.KeyVault.Core.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Extensions.Configuration.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.WindowsAzure.Storage.pdb
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Microsoft.WindowsAzure.Storage.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\ServiceStack.Text.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\Sprache.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Buffers.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Memory.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\NotificationServiceRole.csproj.AssemblyReference.cache
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\NotificationServiceRole.csproj.CoreCompileInputs.cache
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\Notifica.45053D95.Up2Date
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\NotificationServiceRole.dll
+C:\Users\Aleksandar Stankovic\Cloud_Project\Cloud_Project\MovieDiscussionForum\Backend\NotificationServiceRole\obj\Debug\NotificationServiceRole.pdb
